@@ -9,8 +9,8 @@ interface ProjectLinksProps {
   onOpenSite: (url: string) => void;
 }
 
-export function ProjectLinks({ links: { github, site }, rowClassName, linkClassName, onOpenSite }: ProjectLinksProps) {
-  if (!github && !site) return null;
+export function ProjectLinks({ links: { github, site, related }, rowClassName, linkClassName, onOpenSite }: ProjectLinksProps) {
+  if (!github && !site && !related?.length) return null;
 
   return (
     <div className={rowClassName}>
@@ -26,6 +26,12 @@ export function ProjectLinks({ links: { github, site }, rowClassName, linkClassN
           Live Site
         </button>
       )}
+      {related?.map(({ label, url }) => (
+        <a key={url} href={url} target="_blank" rel="noreferrer" className={linkClassName}>
+          <ExternalLink size={16} aria-hidden="true" />
+          {label}
+        </a>
+      ))}
     </div>
   );
 }

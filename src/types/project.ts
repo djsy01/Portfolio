@@ -5,6 +5,7 @@ import type { WorkLogEntry } from '@/components/worklog/WorkLog';
 export interface PublicProjectLinks {
   github?: string | null;
   site?: string | null;
+  related?: { label: string; url: string }[];
 }
 
 export interface TroubleshootingItem {

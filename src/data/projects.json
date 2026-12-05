@@ -36,7 +36,17 @@
       {"src": "/screenshots/worshiplog/login.webp", "label": "로그인", "kind": "desktop"},
       {"src": "/screenshots/worshiplog/mobile-dashboard.webp", "label": "홈 대시보드", "kind": "mobile"},
       {"src": "/screenshots/worshiplog/mobile-guide.webp", "label": "찬양 관리 가이드", "kind": "mobile"},
-      {"src": "/screenshots/worshiplog/mobile-community.webp", "label": "자유게시판", "kind": "mobile"}
+      {"src": "/screenshots/worshiplog/mobile-community.webp", "label": "자유게시판", "kind": "mobile"},
+      {
+        "src": "/screenshots/worshiplog/register.webp",
+        "label": "회원가입",
+        "kind": "desktop"
+      },
+      {
+        "src": "/screenshots/worshiplog/mobile-songs.webp",
+        "label": "찬양 검색과 말씀 추천",
+        "kind": "mobile"
+      }
     ],
     "category": "fullstack",
     "tech": [
@@ -256,7 +266,18 @@
       {"src": "/screenshots/obed/login.webp", "label": "로그인", "kind": "desktop"},
       {"src": "/screenshots/obed/mobile-home.webp", "label": "메인 홈", "kind": "mobile"},
       {"src": "/screenshots/obed/mobile-vision.webp", "label": "공동체 비전", "kind": "mobile"},
-      {"src": "/screenshots/obed/mobile-worship-log.webp", "label": "지난 집회 기록", "kind": "mobile"}
+      {"src": "/screenshots/obed/mobile-worship-log.webp", "label": "지난 집회 기록", "kind": "mobile"},
+      {
+        "src": "/screenshots/obed/mobile-tree.webp",
+        "label": "링크 허브 · 모바일",
+        "kind": "linkHub",
+        "portrait": true
+      },
+      {
+        "src": "/screenshots/obed/tree.webp",
+        "label": "링크 허브 · 데스크톱",
+        "kind": "linkHub"
+      }
     ],
     "category": "frontend",
     "tech": [
@@ -303,7 +324,10 @@
     ],
     "links": {
       "github": "https://github.com/djsy01/obed-homepage",
-      "site": "https://obedworship.inho.pe.kr"
+      "site": "https://obedworship.inho.pe.kr",
+      "related": [
+        { "label": "OBED 링크 허브 (/tree)", "url": "https://obedworship.inho.pe.kr/tree" }
+      ]
     },
     "features": [
       "팀 소개: 메인·비전·멤버 소개와 SNS 연결",
@@ -398,7 +422,17 @@
       {"src": "/screenshots/cookeat/recipe-detail.webp", "label": "레시피 상세", "kind": "desktop"},
       {"src": "/screenshots/cookeat/shopping.webp", "label": "쇼핑 목록", "kind": "desktop"},
       {"src": "/screenshots/cookeat/dashboard.webp", "label": "관리자 대시보드", "kind": "desktop"},
-      {"src": "/screenshots/cookeat/analytics.webp", "label": "관리자 통계", "kind": "desktop"}
+      {"src": "/screenshots/cookeat/analytics.webp", "label": "관리자 통계", "kind": "desktop"},
+      {
+        "src": "/screenshots/cookeat/mobile-home.webp",
+        "label": "메인 홈과 추천 레시피",
+        "kind": "mobile"
+      },
+      {
+        "src": "/screenshots/cookeat/mobile-login.webp",
+        "label": "로그인 및 소셜 로그인",
+        "kind": "mobile"
+      }
     ],
     "category": "frontend",
     "tech": [
@@ -565,7 +599,22 @@
     "screenshots": [
       {"src": "/screenshots/poke-archive/demo-pokedex.gif", "label": "도감 탐색", "kind": "demo"},
       {"src": "/screenshots/poke-archive/demo-board.gif", "label": "게시판 이용", "kind": "demo"},
-      {"src": "/screenshots/poke-archive/demo-party.gif", "label": "파티 구성", "kind": "demo"}
+      {"src": "/screenshots/poke-archive/demo-party.gif", "label": "파티 구성", "kind": "demo"},
+      {
+        "src": "/screenshots/poke-archive/pokemon-detail.webp",
+        "label": "포켓몬 상세 정보",
+        "kind": "desktop"
+      },
+      {
+        "src": "/screenshots/poke-archive/board-write.webp",
+        "label": "게시글 작성",
+        "kind": "desktop"
+      },
+      {
+        "src": "/screenshots/poke-archive/trainer-card.webp",
+        "label": "트레이너 카드와 파티 구성",
+        "kind": "desktop"
+      }
     ],
     "category": "frontend",
     "tech": [
@@ -721,7 +770,17 @@
       {"src": "/screenshots/ut-tailwind/footer.webp", "label": "하단 내비게이션", "kind": "desktop"},
       {"src": "/screenshots/ut-tailwind/mobile-hero.webp", "label": "랜딩 페이지", "kind": "mobile"},
       {"src": "/screenshots/ut-tailwind/mobile-download.webp", "label": "앱 다운로드 및 기사 가입", "kind": "mobile"},
-      {"src": "/screenshots/ut-tailwind/mobile-footer.webp", "label": "하단 내비게이션", "kind": "mobile"}
+      {"src": "/screenshots/ut-tailwind/mobile-footer.webp", "label": "하단 내비게이션", "kind": "mobile"},
+      {
+        "src": "/screenshots/ut-tailwind/about.webp",
+        "label": "회사 소개와 앱 다운로드",
+        "kind": "desktop"
+      },
+      {
+        "src": "/screenshots/ut-tailwind/mobile-faq.webp",
+        "label": "자주 하는 질문",
+        "kind": "mobile"
+      }
     ],
     "category": "frontend",
     "tech": [
@@ -852,7 +911,12 @@
     "image": "/screenshots/rogiarm/home.png",
     "screenshots": [
       {"src": "/screenshots/rogiarm/home.png", "label": "로봇 제어 서비스 소개", "kind": "desktop"},
-      {"src": "/screenshots/rogiarm/data.png", "label": "로봇 데이터 화면", "kind": "desktop"}
+      {"src": "/screenshots/rogiarm/data.png", "label": "로봇 데이터 화면", "kind": "desktop"},
+      {
+        "src": "/screenshots/rogiarm/control.webp",
+        "label": "로봇 팔·차체 제어 화면 (장비 미연결)",
+        "kind": "desktop"
+      }
     ],
     "category": "fullstack",
     "tech": [
@@ -1024,7 +1088,17 @@
       {"src": "https://drive.google.com/file/d/1dtV1Tyrn0UwnWC44p45796whyaHh5otD/view?usp=drive_link", "label": "화면 6", "kind": "general"},
       {"src": "https://drive.google.com/file/d/1d8uAWze-O2-M_bnH_CtB4X97blh_sC8T/view?usp=drive_link", "label": "화면 7", "kind": "general"},
       {"src": "https://drive.google.com/file/d/16xGQeCfCnyu8zGquWGKhBOFJKU_HqGu1/view?usp=drive_link", "label": "화면 8", "kind": "general"},
-      {"src": "https://drive.google.com/file/d/133vADQ1J5bEfMbr_EZD7CSY3vzH7gcss/view?usp=drive_link", "label": "화면 9", "kind": "general"}
+      {"src": "https://drive.google.com/file/d/133vADQ1J5bEfMbr_EZD7CSY3vzH7gcss/view?usp=drive_link", "label": "화면 9", "kind": "general"},
+      {
+        "src": "/screenshots/portfolio/mobile-login.webp",
+        "label": "iOS 스타일 프로필 선택",
+        "kind": "mobile"
+      },
+      {
+        "src": "/screenshots/portfolio/mobile-finder.webp",
+        "label": "모바일 Finder 프로젝트 목록",
+        "kind": "mobile"
+      }
     ],
     "category": "frontend",
     "tech": [

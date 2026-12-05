@@ -17,7 +17,7 @@ export function ScreenshotPreview({ id, shot, index, count, onMove, onOpen }: Pr
   return (
     <div id={id} role="tabpanel" aria-labelledby={`${id}-${index}`}>
       <figure className={styles.figure}>
-        <div className={styles.stage} data-kind={shot.kind}>
+        <div className={styles.stage} data-portrait={shot.kind === 'mobile' || shot.portrait}>
           <button type="button" className={styles.preview} aria-haspopup="dialog"
             aria-label={`${shot.label} 확대 보기`} onClick={onOpen}>
             <Image src={convertImageUrl(shot.src)} alt="" fill unoptimized />

@@ -6,13 +6,14 @@ import { ScreenshotViewer } from './ScreenshotViewer';
 import styles from './ScreenshotGallery.module.css';
 
 const groups = {
-  desktop: '데스크톱', mobile: '모바일', demo: '기능 시연', general: '프로젝트 화면',
+  desktop: '데스크톱', mobile: '모바일', linkHub: '링크 허브', demo: '기능 시연', general: '프로젝트 화면',
 } as const;
 
 export interface Screenshot {
   src: string;
   label: string;
   kind: keyof typeof groups;
+  portrait?: boolean;
 }
 
 interface Props {
