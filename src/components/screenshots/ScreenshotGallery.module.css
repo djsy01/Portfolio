@@ -22,8 +22,8 @@
   border-radius: 8px;
 }
 .preview img { object-fit: contain; }
-.stage[data-kind="mobile"] { padding: 10px; }
-.stage[data-kind="mobile"] .preview {
+.stage[data-portrait="true"] { padding: 10px; }
+.stage[data-portrait="true"] .preview {
   width: auto;
   height: clamp(225px, 42dvh, 340px);
   aspect-ratio: 360 / 780;
