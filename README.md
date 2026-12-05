@@ -222,8 +222,8 @@ Finder와 터미널의 `projects` 명령은 같은 [프로젝트 목록](src/dat
 7. **작업 기록** — `worklog`에 `date`, `title`, `items`를 날짜순으로 입력하면 타임라인으로 표시합니다. 5개를 넘으면 최근 4개만 보이고 전체 보기로 펼칩니다.
 8. **AI 활용** — 프로젝트 ID에 연결된 사례가 있으면 적용한 작업(`scope`), 도구(`tool`), 구현 방식(`approach`)을 표시합니다. [사례 데이터](src/data/projectAi.ts)
 9. **🎬 시연 영상** — `video`에 YouTube 주소(`youtu.be/...`, `watch?v=...`)를 입력하면 16:9 플레이어로 표시합니다.
-10. **🖼️ 스크린샷** — `screenshots`에 `src`(이미지 경로), `label`(화면 이름), `kind`(`desktop`, `mobile`, `demo`, `general`)로 등록합니다. 큰 미리보기 한 장과 썸네일 줄로 표시하고, 유형이 여러 개면 탭으로 나눕니다.
-11. **GitHub / Live Site 버튼** — GitHub는 새 탭에서, Live Site는 Safari 내부 iframe에서 엽니다.
+10. **🖼️ 스크린샷** — `screenshots`에 `src`(이미지 경로), `label`(화면 이름), `kind`(`desktop`, `mobile`, `linkHub`, `demo`, `general`)로 등록합니다. 큰 미리보기 한 장과 썸네일 줄로 표시하고, 유형이 여러 개면 탭으로 나눕니다.
+11. **GitHub / Live Site 버튼** — GitHub와 추가 페이지(`links.related`)는 새 탭에서, Live Site는 Safari 내부 iframe에서 엽니다.
 
 상세 상단에는 `iconImage` 또는 `icon` 이모지, 상태, 기간, `desc`를 표시합니다.
 
