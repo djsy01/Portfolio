@@ -8,12 +8,11 @@
   min-height: 30px;
   padding: 0 7px;
   border-radius: 6px;
-  color: #0064d2;
-  font-size: 12px;
   font-weight: 600;
 }
+.toggle, .commit { color: #0064d2; font-size: 12px; }
 .toggle:hover { background: #edf0f4; }
-.toggle:focus-visible { outline: 2px solid #007aff; }
+.toggle:focus-visible, .commit:focus-visible { outline: 2px solid #007aff; }
 .timeline { list-style: none; margin: 3px 0 0; padding: 0; }
 .entry {
   position: relative;
@@ -58,3 +57,4 @@
   font-size: 13px;
   line-height: 1.5;
 }
+.commit { text-decoration: underline; }

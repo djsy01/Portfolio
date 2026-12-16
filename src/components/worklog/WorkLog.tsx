@@ -6,6 +6,7 @@ export interface WorkLogEntry {
   date: string;
   title: string;
   items: string[];
+  commit?: string;
 }
 
 interface Props {
@@ -34,13 +35,17 @@ export function WorkLog({ entries, sectionClassName, titleClassName }: Props) {
         )}
       </div>
       <ol id={listId} className={styles.timeline} start={start + 1} role="list">
-        {entries.slice(start).map(({ date, title, items }) => (
+        {entries.slice(start).map(({ date, title, items, commit }) => (
           <li key={date} className={styles.entry}>
             <time className={styles.date} dateTime={date.replaceAll('.', '-')}>{date}</time>
             <h4 className={styles.title}>{title}</h4>
             <ul className={styles.items}>
               {items.map((item) => <li key={item}>{item}</li>)}
             </ul>
+            {commit && (
+              <a className={styles.commit} href={commit} target="_blank" rel="noopener noreferrer"
+                aria-label={`${date} ${title} GitHub 커밋 보기`}>GitHub 커밋 보기</a>
+            )}
           </li>
         ))}
       </ol>

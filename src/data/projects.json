@@ -18,11 +18,77 @@
         "title": "프로젝트 기획",
         "items": [
           "찬양 콘티 구성·공유와 성경 말씀 기반 찬양 추천 플랫폼 기획"
-        ]
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/7b21fae"
+      },
+      {
+        "date": "2026.03.12",
+        "title": "웹 콘티·악보·팀 스페이스",
+        "items": [
+          "콘티 구성, 악보 업로드, 팀 스페이스와 배포 설정 추가"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/5430ec7"
+      },
+      {
+        "date": "2026.03.13",
+        "title": "순서지 PDF 내보내기",
+        "items": [
+          "콘티 PDF 출력과 팀 스페이스 콘티 공유 구현"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/6c8f2aa"
+      },
+      {
+        "date": "2026.05.05",
+        "title": "Flutter 앱 개발 착수",
+        "items": [
+          "Flutter 프로젝트 초기 설정과 모바일 앱 구현 시작"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/850be35"
+      },
+      {
+        "date": "2026.05.11",
+        "title": "팀 채팅·알림과 PDF 개선",
+        "items": [
+          "FCM 푸시, 팀 채팅, 로그인 유지와 PDF 내보내기 개선"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/c5b9f1c"
+      },
+      {
+        "date": "2026.10.04",
+        "title": "로그인·회원가입 보호 강화",
+        "items": [
+          "비밀번호 정책을 강화하고 로그인·회원가입 요청에 호출 제한을 적용"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/ddb04a8"
+      },
+      {
+        "date": "2026.11.27",
+        "title": "웹 API 배포와 Flutter 빌드 점검",
+        "items": [
+          "서버 변경을 운영에 반영하고 Flutter 빌드 CI를 수정"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/6f43f48"
+      },
+      {
+        "date": "2026.11.30",
+        "title": "운영 API를 Rust로 전환 · 앱 테스트",
+        "items": [
+          "NestJS에서 Rust(axum)로 운영 API 전환",
+          "Flutter에 Spotify 검색·팀 관리·묵상·커뮤니티를 추가하고 Android 테스트 APK와 iOS 시뮬레이터 통합 테스트를 확인"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/a855cc8"
+      },
+      {
+        "date": "2026.12.01",
+        "title": "의존성 업데이트·서버 검사 정리",
+        "items": [
+          "Rust·Flutter 의존성 패치, NestJS lint 검사 분리, 웹·서버 취약 의존성 갱신"
+        ],
+        "commit": "https://github.com/djsy01/WorshipLog/commit/38f7e526d19d77614f174ab7014b0baf694cb4f5"
       }
     ],
     "date": "2026.03.05 ~ 현재",
-    "status": "진행중",
+    "status": "개발중",
     "icon": "📖",
     "iconImage": "/icons/worshiplog.png",
     "type": "personal",
@@ -34,9 +100,9 @@
       {"src": "/screenshots/worshiplog/guide-meditation.webp", "label": "말씀 묵상 가이드", "kind": "desktop"},
       {"src": "/screenshots/worshiplog/community.webp", "label": "커뮤니티", "kind": "desktop"},
       {"src": "/screenshots/worshiplog/login.webp", "label": "로그인", "kind": "desktop"},
-      {"src": "/screenshots/worshiplog/mobile-dashboard.webp", "label": "홈 대시보드", "kind": "mobile"},
-      {"src": "/screenshots/worshiplog/mobile-guide.webp", "label": "찬양 관리 가이드", "kind": "mobile"},
-      {"src": "/screenshots/worshiplog/mobile-community.webp", "label": "자유게시판", "kind": "mobile"},
+      {"src": "/screenshots/worshiplog/mobile-dashboard.webp", "label": "홈 대시보드 (모바일 웹)", "kind": "mobile"},
+      {"src": "/screenshots/worshiplog/mobile-guide.webp", "label": "찬양 관리 가이드 (모바일 웹)", "kind": "mobile"},
+      {"src": "/screenshots/worshiplog/mobile-community.webp", "label": "자유게시판 (모바일 웹)", "kind": "mobile"},
       {
         "src": "/screenshots/worshiplog/register.webp",
         "label": "회원가입",
@@ -44,13 +110,14 @@
       },
       {
         "src": "/screenshots/worshiplog/mobile-songs.webp",
-        "label": "찬양 검색과 말씀 추천",
+        "label": "찬양 검색과 말씀 추천 (모바일 웹)",
         "kind": "mobile"
       }
     ],
     "category": "fullstack",
     "tech": [
-      "Next.js 15",
+      "Next.js 16",
+      "Rust (axum)",
       "NestJS 11",
       "TypeScript",
       "Tailwind CSS v4",
@@ -69,7 +136,7 @@
       "팀 스페이스: QR코드·24시간 초대 토큰으로 팀원 초대, 역할별 권한 관리",
       "팀 채팅: 파일 첨부(50MB)·읽음 표시·메시지 검색, FCM 푸시 알림",
       "묵상: 성경 구절 기반 찬양 큐레이션, 일별·랜덤 묵상 추천",
-      "멀티 플랫폼: 다크모드·반응형 웹과 Flutter iOS/Android 앱"
+      "멀티 플랫폼: 다크모드·반응형 웹 운영, Flutter iOS·Android 앱 개발 중(스토어 미출시)"
     ],
     "problems": [
       "찬양 리스트·악보·예배 순서지가 각기 다른 도구에 분산되어 예배 준비가 비효율적",
@@ -87,7 +154,7 @@
       {
         "category": "Frontend",
         "items": [
-          "Next.js 15",
+          "Next.js 16",
           "TypeScript",
           "Tailwind CSS v4"
         ]
@@ -95,8 +162,8 @@
       {
         "category": "Backend",
         "items": [
-          "NestJS 11",
-          "Prisma 7"
+          "Rust · axum · SQLx (운영 API)",
+          "NestJS 11 · Prisma 7 (롤백용)"
         ]
       },
       {
@@ -170,8 +237,9 @@
       "권한 정리: 콘티 악보 업로드와 수정·삭제 버튼 노출을 사용자 역할 기준으로 다시 정리했습니다."
     ],
     "outcomes": [
-      "기획부터 웹(Next.js)·서버(NestJS)·앱(Flutter)까지 1인으로 개발해 실제 도메인에 배포했습니다.",
-      "곡 등록 → 콘티 구성 → PDF 순서지 → 팀 공유·채팅으로 이어지는 예배 준비 흐름을 하나의 서비스로 연결했습니다."
+      "1인으로 기획·개발한 웹을 운영 도메인에 배포하고, 운영 API를 NestJS에서 Rust(axum)로 전환했습니다.",
+      "곡 등록 → 콘티 구성 → PDF 순서지 → 팀 공유·채팅으로 이어지는 예배 준비 흐름을 하나의 서비스로 연결했습니다.",
+      "Flutter 앱은 개발 중입니다. Android는 테스트용 베타 APK로 검증했으며 정식 스토어 출시는 아직 진행하지 않았습니다."
     ]
   },
   {
@@ -241,16 +309,71 @@
         ]
       },
       {
+        "date": "2026.01.27",
+        "title": "프론트엔드 구현 완료",
+        "items": [
+          "리뉴얼 프론트엔드 작업 마무리"
+        ],
+        "commit": "https://github.com/djsy01/obedworship/commit/d1d73ed"
+      },
+      {
         "date": "2026.11.24",
         "title": "운영 점검",
         "items": [
           "코드 리뷰 후속 수정",
           "Node.js 운영 실행 경로 검증"
         ]
+      },
+      {
+        "date": "2026.11.27",
+        "title": "회원 권한·집회 상세 운영 반영",
+        "items": [
+          "역할별 권한과 마이페이지를 정리하고 집회 상세의 영상·사진·악보 탭 복원"
+        ],
+        "commit": "https://github.com/djsy01/obedworship/commit/e23c2b3"
+      },
+      {
+        "date": "2026.12.02",
+        "title": "링크 허브·악보 접근 개선",
+        "items": [
+          "공식 링크 허브 /tree 추가, 집회 주제 말씀 표시, 비로그인 악보 다운로드를 로그인으로 연결"
+        ],
+        "commit": "https://github.com/djsy01/obedworship/commit/577fb7f"
+      },
+      {
+        "date": "2026.12.03",
+        "title": "멤버 관리·의존성 업데이트",
+        "items": [
+          "운영자 멤버 관리 기능과 Vue Router·Vite 업데이트를 운영에 반영"
+        ],
+        "commit": "https://github.com/djsy01/obedworship/commit/38d7e5c"
+      },
+      {
+        "date": "2026.12.06",
+        "title": "링크 허브에 곡 미리듣기 추가",
+        "items": [
+          "Build Up 미리듣기와 SoundCloud 링크를 운영에 반영"
+        ],
+        "commit": "https://github.com/djsy01/obedworship/commit/95a0d97"
+      },
+      {
+        "date": "2026.12.10",
+        "title": "리뉴얼 최종 커밋 · DB 재시작 장애 대응",
+        "items": [
+          "MySQL 연결을 유닉스 소켓 기반으로 바꿔 재시작 후 접속 오류를 해결하고 기본 브랜치에 병합"
+        ],
+        "commit": "https://github.com/djsy01/obedworship/commit/d537a9c66dbc0c20f88e73ebe2d9b27895da2dbe"
+      },
+      {
+        "date": "2026.12.12",
+        "title": "운영 점검",
+        "items": [
+          "Notion 작업일지에 DB 자동 백업·복원과 서버 재부팅 후 API 자동 복구 확인을 기록"
+        ]
       }
     ],
-    "date": "2025.11.15 ~ 현재",
-    "status": "진행중",
+    "date": "2025.11.20 ~ 2026.12.10",
+    "status": "운영중",
     "icon": "🎭",
     "iconImage": "/icons/obed.jpg",
     "type": "team",
@@ -323,7 +446,7 @@
       }
     ],
     "links": {
-      "github": "https://github.com/djsy01/obed-homepage",
+      "github": "https://github.com/djsy01/obedworship",
       "site": "https://obedworship.inho.pe.kr",
       "related": [
         { "label": "OBED 링크 허브 (/tree)", "url": "https://obedworship.inho.pe.kr/tree" }
@@ -374,7 +497,7 @@
         "title": "권한 검사가 화면에만 있던 관리자·개인 API",
         "problem": "코드 리뷰에서 관리자 쓰기 API와 마이페이지·신청 내역이 서버에서 권한과 소유권을 충분히 확인하지 않는다는 지적을 받았습니다.",
         "solution": "관리자 쓰기 API는 서버에서 admin·operator 권한을 확인하고, 개인 데이터에는 로그인·소유권 검사를 적용했습니다. 이메일 인증 후에는 일회용 토큰으로만 가입·재설정을 완료하고, 비밀번호를 바꾸면 기존 로그인 토큰을 무효화했습니다.",
-        "result": "로컬 MySQL에서 API 응답 16건(로그인, 작성자·관리자 권한 등)을 확인했습니다. 운영 배포 전 단계입니다."
+        "result": "운영 반영 전에 로컬 MySQL에서 로그인과 작성자·관리자 권한 등 API 응답 16건을 확인했습니다."
       },
       {
         "title": "파일 교체 시 공유 파일 삭제 위험",
@@ -387,11 +510,11 @@
       "구조 전환: HTML·CSS·JS와 React로 만든 정적 사이트를 Vue + Node.js(Express)로 나누고, 집회 데이터를 DB로 옮겼습니다.",
       "스타일 분리: 페이지별 CSS 파일로 나누고 공통 스타일만 main.css에 남겼습니다.",
       "SQL 입력 정리: API가 허용한 필드만 SQL에 반영하도록 정리했습니다.",
-      "코드 기준: 파일당 80줄 기준과 검증 명령을 문서(AGENTS.md)로 정리했습니다."
+      "코드 기준: 파일당 60줄 기준과 빌드·타입 검사 명령을 AGENTS.md에 정리했습니다."
     ],
     "outcomes": [
-      "코드 리뷰 반영 후 빌드·80줄 검사·타입 검사, 서버 테스트 3건, npm audit 0건(검사 시점 기준)을 통과했습니다.",
-      "정적 페이지를 관리자가 직접 집회 정보를 바꿀 수 있는 서비스로 전환했습니다. 운영 배포와 실제 메일 발송 확인은 남은 작업입니다."
+      "회원 권한, 마이페이지, 집회 상세 탭과 링크 허브를 운영 사이트에 반영했습니다.",
+      "정적 페이지를 관리자가 직접 집회 정보를 관리하는 운영 사이트로 전환했습니다. 12월 12일 운영 점검에서 DB 백업·복원과 서버 재부팅 후 API 자동 복구를 확인했습니다."
     ]
   },
   {
@@ -410,7 +533,42 @@
         "출시 직전 버그 수정(인증 role, 페이지네이션, 상품 설명 렌더링)과 ESLint 경고 정리"
       ]
     },
-    "date": "2026.05.28 ~ 2026.07.07",
+    "worklog": [
+      {
+        "date": "2026.06.04",
+        "title": "개인 작업일지 작성 시작",
+        "items": [
+          "팀 저장소에 담당 영역과 일별 작업을 남기기 시작"
+        ],
+        "commit": "https://github.com/FRONTENDBOOTCAMP-17th/Cookeat/commit/5666d15"
+      },
+      {
+        "date": "2026.06.18",
+        "title": "RLS 변경 기록",
+        "items": [
+          "Supabase 행 수준 보안 정책 마이그레이션 작업을 일지에 정리"
+        ],
+        "commit": "https://github.com/FRONTENDBOOTCAMP-17th/Cookeat/commit/a3c7798"
+      },
+      {
+        "date": "2026.07.07",
+        "title": "출시 전 사용자 흐름 점검",
+        "items": [
+          "소셜 로그인 권한 반영, 상품 목록 페이지네이션과 상세 화면 오류 수정",
+          "팀 통합 버전을 main에 병합"
+        ],
+        "commit": "https://github.com/FRONTENDBOOTCAMP-17th/Cookeat/commit/b5f0591"
+      },
+      {
+        "date": "2026.07.08",
+        "title": "팀 저장소 최종 커밋",
+        "items": [
+          "기본 브랜치 develop에 관리자 페이지 실행 화면을 README에 추가한 변경 병합"
+        ],
+        "commit": "https://github.com/FRONTENDBOOTCAMP-17th/Cookeat/commit/801ff9ef08e539022729fc8cb8ceb5f3ff73510c"
+      }
+    ],
+    "date": "2026.05.28 ~ 2026.07.08",
     "status": "완료",
     "icon": "🍳",
     "iconImage": "/icons/cookeat.png",
@@ -590,7 +748,41 @@
       ],
       "motivation": "멋쟁이사자처럼 프론트엔드 17기 중간 프로젝트로, HTML로 먼저 구현한 뒤 React로 전환하며 두 방식의 차이를 직접 경험했습니다. 포켓몬 정보와 공략을 한 곳에서 나누는 공간을 목표로 했습니다."
     },
-    "date": "2026.03.26 ~ 2026.05.24",
+    "worklog": [
+      {
+        "date": "2026.05.19",
+        "title": "마이페이지와 인증 API 연동",
+        "items": [
+          "내 포켓몬, 게시글, 포획 통계를 API에 연결하고 프로필 수정과 로그인 상태를 정리"
+        ],
+        "commit": "https://github.com/gyuhwa9922/poke-archive/commit/97ff8b3"
+      },
+      {
+        "date": "2026.05.24",
+        "title": "게시판·사용자 코드 정리",
+        "items": [
+          "게시판의 미사용 댓글 조회를 제거하고 사용자 인증 코드의 중복 타입 변환을 정리"
+        ],
+        "commit": "https://github.com/gyuhwa9922/poke-archive/commit/139dc01"
+      },
+      {
+        "date": "2026.05.25",
+        "title": "프로젝트 README 정리",
+        "items": [
+          "팀 README 작성 변경을 기본 브랜치에 병합"
+        ],
+        "commit": "https://github.com/gyuhwa9922/poke-archive/commit/a2252c6"
+      },
+      {
+        "date": "2026.05.26",
+        "title": "팀 저장소 최종 커밋",
+        "items": [
+          "게시글 작성 내용을 localStorage에 저장하는 기능을 기본 브랜치에 병합"
+        ],
+        "commit": "https://github.com/gyuhwa9922/poke-archive/commit/cc595b531981fc5ceb8cc7ad5ad2a23abb34ab4a"
+      }
+    ],
+    "date": "2026.03.26 ~ 2026.05.26",
     "status": "완료",
     "icon": "📚",
     "iconImage": "/icons/poke-archive.png",
@@ -757,6 +949,16 @@
       ],
       "motivation": "멋쟁이사자처럼 프론트엔드 17기 회고조와 함께한 과제로, 시안을 실제 화면으로 옮기는 퍼블리싱 역량과 Tailwind 활용을 익히기 위해 진행했습니다."
     },
+    "worklog": [
+      {
+        "date": "2026.02.10",
+        "title": "섹션 통합과 반응형 마무리",
+        "items": [
+          "헤더·배너·About·Download·Apply·FAQ를 통합하고 최종 스타일과 반응형을 정리"
+        ],
+        "commit": "https://github.com/FRONTENDBOOTCAMP-17th/vite-min-tailwind/commit/1ee54f688142d54d4f114a56bbccdb5b9429c1f6"
+      }
+    ],
     "date": "2026.02.10 ~ 2026.02.10",
     "status": "완료",
     "icon": "🚕",
@@ -837,7 +1039,7 @@
       }
     ],
     "links": {
-      "github": null,
+      "github": "https://github.com/FRONTENDBOOTCAMP-17th/vite-min-tailwind",
       "site": "https://vitemin-tailwind.netlify.app/"
     },
     "techStack": [
@@ -888,6 +1090,13 @@
         ]
       },
       {
+        "date": "2025.05.23",
+        "title": "백엔드 복원",
+        "items": [
+          "Notion 작업일지에 서버 문제로 백엔드를 복원한 작업을 기록"
+        ]
+      },
+      {
         "date": "2025.05.29",
         "title": "프론트·백엔드 연결",
         "items": [
@@ -901,9 +1110,17 @@
           "통합 레포지토리로 서버·사이트 배포",
           "README 정리"
         ]
+      },
+      {
+        "date": "2025.06.12",
+        "title": "통합 저장소 최종 커밋",
+        "items": [
+          "라즈베리파이 실행 환경과 사용 라이브러리를 README에 정리"
+        ],
+        "commit": "https://github.com/Rogi4Rm/AutoMaitc_RobotTransfer/commit/cd94e5dfa25582de33119759ff9de499c3b9bfe9"
       }
     ],
-    "date": "2025.06.11 ~ 2025.11.03",
+    "date": "2025.05.07 ~ 2025.06.12",
     "status": "완료",
     "icon": "🤖",
     "iconImage": "/icons/rogiarm.png",
@@ -1071,10 +1288,26 @@
         "items": [
           "macOS 데스크톱 컨셉의 포트폴리오 페이지 기획"
         ]
+      },
+      {
+        "date": "2026.11.27",
+        "title": "프로젝트 상세 화면 개편",
+        "items": [
+          "웹·모바일 공용 상세 화면, 작업 기록과 스크린샷 갤러리를 운영 배포"
+        ],
+        "commit": "https://github.com/djsy01/Portfolio/commit/77348f7"
+      },
+      {
+        "date": "2026.12.06",
+        "title": "프로젝트 스크린샷·OBED 링크 허브",
+        "items": [
+          "모바일 화면과 주요 기능 스크린샷을 보강하고 OBED /tree 연결"
+        ],
+        "commit": "https://github.com/djsy01/Portfolio/commit/7c7bf8b7bfeedefa6388c900b7188ed340d8fe64"
       }
     ],
-    "date": "",
-    "status": "완료",
+    "date": "2026.01.06 ~ 2026.12.06",
+    "status": "운영중",
     "icon": "💼",
     "iconImage": "/icons/portfolio.png",
     "type": "personal",
@@ -1120,7 +1353,7 @@
     ],
     "links": {
       "github": "https://github.com/djsy01/Portfolio",
-      "site": "https://portfolio-gamma-nine-ulldr7th7m.vercel.app/"
+      "site": "https://portfolio.inho.pe.kr"
     },
     "techStack": [
       {
@@ -1181,7 +1414,7 @@
       "데이터 중심: 프로젝트 설명·작업 기록·트러블슈팅을 projects.json에서 관리하고 화면은 데이터를 그리기만 합니다."
     ],
     "outcomes": [
-      "9개 프로젝트를 데스크톱처럼 직접 열어 보는 포트폴리오를 1인으로 만들어 Vercel에 배포했습니다."
+      "프로젝트를 데스크톱처럼 직접 열어 보는 포트폴리오를 1인으로 만들어 Vercel에 배포했습니다."
     ]
   },
   {
@@ -1225,11 +1458,11 @@
         "date": "2025.07.04",
         "title": "QR 티켓",
         "items": [
-          "QR 코드 생성 및 QR 확인 페이지 구현"
+          "예매 후 QR 코드 생성 구현"
         ]
       }
     ],
-    "date": "2025.08.29 ~ 현재",
+    "date": "2025.06.15 ~ 현재",
     "status": "진행중",
     "icon": "🎫",
     "type": "team",
@@ -1388,11 +1621,19 @@
         "title": "4주차 · 마무리",
         "items": [
           "설정·문서·물어보기 기능, 사용성 테스트 반영",
-          "다크 모드·반응형, 접근성(WCAG AA), Playwright E2E 15/15 통과"
+          "다크 모드·반응형, 접근성 대비 점검과 Playwright E2E 최종 검증 준비"
+        ]
+      },
+      {
+        "date": "2026.11.26",
+        "title": "최종 병합과 관리자 매뉴얼",
+        "items": [
+          "미사용 코드 정리, 접근성 점검 및 Playwright E2E 15건 통과 후 최종 변경을 병합",
+          "실제 화면 기준 관리자 매뉴얼과 스크린샷 정리"
         ]
       }
     ],
-    "date": "2026.10.28 ~ 2026.11.27",
+    "date": "2026.10.28 ~ 2026.11.26",
     "status": "완료",
     "icon": "⚙️",
     "iconImage": "/icons/edu-portal.png",
